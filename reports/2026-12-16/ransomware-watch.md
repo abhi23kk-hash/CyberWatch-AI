@@ -1,6 +1,6 @@
 # Ransomware-Relevant Vulnerability Watch
 
-Generated: 2026-12-16 04:28 UTC
+Generated: 2026-12-16 19:32 UTC
 Records included: 366
 
 ## Data Sources
