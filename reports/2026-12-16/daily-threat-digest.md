@@ -1,6 +1,6 @@
 # Cybersecurity Daily Intelligence Digest
 
-Generated: 2026-12-16 07:05 UTC
+Generated: 2026-12-16 22:15 UTC
 Records included: 35
 
 ## Data Sources
@@ -14,226 +14,246 @@ Gemini AI analysis was unavailable. The collected vulnerability records are reta
 
 ## Vulnerability Findings
 
-### CVE-2024-58345 — HIGH (CVSS: 7.3)
+### CVE-2026-109113 — HIGH (CVSS: 8.5)
 
-- Published: 2026-12-09T07:19:05.293
-- Description: OS Command Injection Vulnerability in Hitachi Storage Navigator.
+- Published: 2026-12-09T22:17:42.453
+- Description: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109113
 
-This issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-95-00/00, SVP 80-06-90/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-23-00/00, SVP 90-09-23/00.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2024-58345
+### CVE-2026-126959 — MEDIUM (CVSS: 4.9)
 
-### CVE-2024-58346 — HIGH (CVSS: 7.3)
+- Published: 2026-12-09T22:17:44.070
+- Description: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra. Authentication is required to exploit this vulnerability.
 
-- Published: 2026-12-09T07:19:05.580
-- Description: OS Command Injection Vulnerability in Hitachi Storage Navigator.
+The specific flaw exists within the implementation of the importFile method. Due to the improper restriction of XML External Entity (XXE) references, a crafted document specifying a URI causes the XML parser to access the URI and embed the contents back into the XML document for further processing. An attacker can leverage this vulnerability to disclose information in the context of the service account. Was ZDI-CAN-30640.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-126959
 
-This issue affects Hitachi Virtual Storage Platform G1000, G1500, F1500: before DKCMAIN 80-06-96-00/00, SVP 80-06-91/00; Hitachi Virtual Storage Platform 5100, 5500, 5100H, 5500H, 5200, 5600, 5200H, 5600H: before DKCMAIN 90-09-24-00/00, SVP 90-09-24/00.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2024-58346
+### CVE-2026-133989 — MEDIUM (CVSS: 6.8)
 
-### CVE-2024-58347 — HIGH (CVSS: 7.3)
+- Published: 2026-12-09T22:17:44.397
+- Description: LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
 
-- Published: 2026-12-09T07:19:05.793
-- Description: OS Command Injection Vulnerability in Hitachi Storage Navigator.
+The specific flaw exists within the handling of JSON schema references in chat completion requests. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this in conjunction with other vulnerabilities to disclose information in the context of the service account. Was ZDI-CAN-31295.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133989
 
-This issue affects Hitachi Virtual Storage Platform G100, G200, G400, G600, G800, F400, F600, F800: before DKCMAIN 83-06-23-X0/00, SVP 83-06-24-X0/00; Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F700, F900: before DKCMAIN 88-08-13-XX/00, SVP 88-08-15-X0/00; Hitachi Virtual Storage Platform E590, E790, E990, E1090, E590H, E790H, E1090H: before DKCMAIN 93-07-23-X0/00, SVP 93-07-23-X0/00.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2024-58347
+### CVE-2026-133991 — MEDIUM (CVSS: 5.9)
 
-### CVE-2025-15717 — LOW (CVSS: 3.5)
+- Published: 2026-12-09T22:17:44.553
+- Description: LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
 
-- Published: 2026-12-09T07:19:06.020
-- Description: The UsersWP  WordPress plugin before 1.2.37 does not sanitise and escape the icon setting of its form builder fields before it is used in an admin page, which could allow high privilege users such as admin to perform Stored Cross-Site Scripting attacks even when the unfiltered_html capability is disallowed (for example in multisite setup).
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2025-15717
+The specific flaw exists within the handling of errors in JSON schema validation. The issue results from the exposure of sensitive information in error messages returned to the client. An attacker can leverage this in conjunction with other vulnerabilities to disclose information in the context of the service account. Was ZDI-CAN-31434.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133991
 
-### CVE-2025-71480 — HIGH (CVSS: 7.1)
+### CVE-2026-133992 — HIGH (CVSS: 8.1)
 
-- Published: 2026-12-09T07:19:06.223
-- Description: Shinobi before commit 92d34a63 contains a path traversal vulnerability in the HLS stream API route in libs/webServerStreamPaths.js that allows authenticated attackers to read arbitrary files via the :file parameter. Low-privileged accounts permitted to watch a monitor's stream can send encoded ..%2f sequences to read files like super.json containing the superuser password hash.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2025-71480
+- Published: 2026-12-09T22:17:44.713
+- Description: LM Studio Weak Credentials Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
 
-### CVE-2025-71481 — CRITICAL (CVSS: 9.2)
+The specific flaw exists within the authentication mechanism for the CLI identity. The issue results from the use of weak credentials. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system. Was ZDI-CAN-31435.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133992
 
-- Published: 2026-12-09T07:19:06.533
-- Description: Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who obtain the hash, such as by reading super.json through a file disclosure flaw, can log in as superuser and control all accounts and system settings.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2025-71481
+### CVE-2026-133994 — CRITICAL (CVSS: 9.1)
 
-### CVE-2025-9480 — MEDIUM (CVSS: 5.3)
+- Published: 2026-12-09T22:17:44.867
+- Description: LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.
 
-- Published: 2026-12-09T07:19:06.770
-- Description: Insecure Inherited Permissions in Hitachi Storage Navigator.
+The specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account. Was ZDI-CAN-31436.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133994
 
-This issue affects Hitachi Virtual Storage Platform G130, G150, G350, G370, G700, G900, F350, F370, F700, F900: before DKCMAIN 88-08-18-xx/00, SVP 88-08-20-xx/00; Hitachi Virtual Storage Platform E390, E590, E790, E990, E1090, E390H, E590H, E790H, E1090H: before DKCMAIN 93-07-28-xx/00, SVP 93-07-28-xx/00; Hitachi Virtual Storage Platform One Block 23, One Block 24, One Block 26, One Block 28: before DKCMAIN A3-04-22-xx/00, MPC A3-04-22-xx/00.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2025-9480
+### CVE-2026-133995 — CRITICAL (CVSS: 9.8)
 
-### CVE-2026-101332 — HIGH (CVSS: 8.1)
+- Published: 2026-12-09T22:17:45.030
+- Description: LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
 
-- Published: 2026-12-09T07:19:07.350
-- Description: The BackWPup  WordPress plugin before 5.7.9 does not avoid storing a reusable administrator authentication cookie in the database included in its backups, allowing unauthenticated attackers who can download a backup on servers that ignore .htaccess to forge an administrator session when a non-default cron authentication setting is enabled.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101332
+The specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31292.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133995
 
-### CVE-2026-102921 — MEDIUM (CVSS: 5.3)
+### CVE-2026-135063 — MEDIUM (CVSS: 4.3)
 
-- Published: 2026-12-09T07:19:07.500
-- Description: The Mailchimp for WooCommerce WordPress plugin before 6.4 does not verify that a request comes from the owner of an email address before recording a subscribed marketing-consent status for it, allowing unauthenticated attackers to opt arbitrary email addresses into the store's Mailchimp audience.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-102921
+- Published: 2026-12-09T22:17:45.213
+- Description: GitLab has remediated an issue in GitLab EE affecting all versions from 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to use AI models in GitLab Duo Agent Platform sessions that were not made available to them due to improper input validation.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135063
 
-### CVE-2026-103698 — HIGH (CVSS: 8.1)
+### CVE-2026-137112 — MEDIUM (CVSS: 6.5)
 
-- Published: 2026-12-09T07:19:08.183
-- Description: The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not require authentication on its quarantine-restore functionality and can be made to disclose an administrator's internal access token to unauthenticated users, allowing an unauthenticated attacker to restore previously-quarantined malicious code to an executable location on the server, leading to remote code execution.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-103698
+- Published: 2026-12-09T22:17:45.573
+- Description: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 2.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to cause a denial of service through excessive memory consumption due to improper handling of responses from external servers.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-137112
 
-### CVE-2026-103699 — HIGH (CVSS: 7.5)
+### CVE-2026-137811 — MEDIUM (CVSS: 4.3)
 
-- Published: 2026-12-09T07:19:08.333
-- Description: The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not use WordPress nonces and builds its own anti-CSRF token from a client-supplied header without a trusted-proxy check, allowing an unauthenticated attacker to forge a token that is accepted in an administrator's session and, through a single cross-site request, store firewall configuration that is then executed on every page load to replace the entire site's output or take the site offline.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-103699
+- Published: 2026-12-09T22:17:45.737
+- Description: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 11.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to prevent merge request discussions from being displayed due to improper input validation.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-137811
 
-### CVE-2026-103700 — HIGH (CVSS: 7.1)
+### CVE-2026-142383 — CRITICAL (CVSS: 9.8)
 
-- Published: 2026-12-09T07:19:08.483
-- Description: The Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91 does not escape stored firewall-definition data before rendering it on its own administration screen and does not use WordPress nonces, so an unauthenticated attacker who forges the Anti-Malware Security and Brute-Force Firewall WordPress plugin before 4.23.91's custom token can, through a cross-site request to a logged-in administrator, store a script that then executes in the session of any administrator who views that screen.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-103700
+- Published: 2026-12-09T22:17:45.913
+- Description: An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142383
 
-### CVE-2026-111187 — Unknown (CVSS: N/A)
+### CVE-2026-142385 — HIGH (CVSS: 7.5)
 
-- Published: 2026-12-09T07:19:10.593
-- Description: Rejected reason: This CVE ID is a duplicate of CVE-2026-120505. Please use CVE-2026-120505 instead.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-111187
+- Published: 2026-12-09T22:17:46.080
+- Description: An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0 all versions may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142385
 
-### CVE-2026-111188 — Unknown (CVSS: N/A)
+### CVE-2026-142386 — HIGH (CVSS: 8.3)
 
-- Published: 2026-12-09T07:19:10.720
-- Description: Rejected reason: This CVE ID is a duplicate of CVE-2026-120506. Please use CVE-2026-120506 instead.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-111188
+- Published: 2026-12-09T22:17:46.340
+- Description: A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142386
 
-### CVE-2026-111963 — MEDIUM (CVSS: 6.6)
+### CVE-2026-142387 — MEDIUM (CVSS: 5.3)
 
-- Published: 2026-12-09T07:19:11.040
-- Description: The Total Upkeep  WordPress plugin before 1.17.5 does not validate or contain file paths supplied by the remote source of a Direct Transfer migration before writing the received files to disk, allowing a malicious or compromised migration source to write arbitrary files anywhere the web server can write and achieve remote code execution on the receiving site, once an administrator of that site initiates the migration.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-111963
+- Published: 2026-12-09T22:17:46.563
+- Description: An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of information via crafted requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142387
 
-### CVE-2026-111964 — MEDIUM (CVSS: 6.6)
+### CVE-2026-142388 — HIGH (CVSS: 8.8)
 
-- Published: 2026-12-09T07:19:11.197
-- Description: The Total Upkeep  WordPress plugin before 1.17.5 does not validate a value it receives from a remote migration source before writing it into the site's main configuration file, allowing a malicious or compromised source to inject arbitrary PHP code that then executes persistently on the destination site, including on unauthenticated requests, when an administrator runs a migration from that source.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-111964
+- Published: 2026-12-09T22:17:46.733
+- Description: An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142388
 
-### CVE-2026-113471 — LOW (CVSS: 3.5)
+### CVE-2026-142389 — MEDIUM (CVSS: 4.8)
 
-- Published: 2026-12-09T07:19:11.753
-- Description: The Depicter — Popup & Slider Builder WordPress plugin before 4.8.6 does not correctly prevent script elements from being stored in slider and popup documents when the site forbids unfiltered HTML: its input filtering can be bypassed with encoded markup or by choosing script as an element's tag, and its own output filter allows the script element through. This allows users with the Editor role, who would not normally be permitted to store scripts on a hardened or multisite install, to store JavaScript that executes in the browser of any visitor who views the affected slider.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113471
+- Published: 2026-12-09T22:17:46.887
+- Description: An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged attacker to perform an XSS attack
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142389
 
-### CVE-2026-117589 — HIGH (CVSS: 7.2)
+### CVE-2026-142390 — LOW (CVSS: 2.3)
 
-- Published: 2026-12-09T07:19:12.650
-- Description: The Flying Scripts: Delay JavaScript to Improve Site Speed & Performance WordPress plugin before 1.2.6 does not properly sanitize and escape comment content, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks that execute in the browser of any visitor who views an affected page.
+- Published: 2026-12-09T22:17:47.047
+- Description: A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit invalid parameters via proxied requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142390
 
-This is an incomplete fix of CVE-2026-109990, which version 1.2.5 does not fully resolve.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-117589
+### CVE-2026-142391 — MEDIUM (CVSS: 5.4)
 
-### CVE-2026-117590 — LOW (CVSS: 3.5)
+- Published: 2026-12-09T22:17:47.207
+- Description: An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to gain improper access control via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker owned malicious server.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142391
 
-- Published: 2026-12-09T07:19:12.800
-- Description: The Flying Scripts: Delay JavaScript to Improve Site Speed & Performance WordPress plugin before 1.2.7 does not properly escape one of its stored settings before printing it inside an inline script block on every front-end page, allowing high-privilege users such as administrators to inject arbitrary JavaScript that executes in the browser of every visitor. This is only exploitable on multisite installs, or where unfiltered_html is otherwise disabled, since administrators are normally permitted to use JavaScript.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-117590
+### CVE-2026-142392 — MEDIUM (CVSS: 6.5)
 
-### CVE-2026-118044 — CRITICAL (CVSS: 10.0)
+- Published: 2026-12-09T22:17:47.387
+- Description: An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to cause a denial of service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-142392
 
-- Published: 2026-12-09T07:19:12.947
-- Description: The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitrary database tables, including WordPress core tables, resulting in data loss and site unavailability.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118044
+### CVE-2026-144390 — MEDIUM (CVSS: 5.3)
 
-### CVE-2026-118424 — MEDIUM (CVSS: 5.3)
+- Published: 2026-12-09T22:17:47.550
+- Description: A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow an unauthenticated attacker to crash the capwap daemon via crafted UDP packets.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-144390
 
-- Published: 2026-12-09T07:19:14.273
-- Description: The LazyTasks  WordPress plugin before 1.8.67 does not remove the OAuth client secrets from its social login configuration before returning it through a public REST endpoint, allowing unauthenticated users to retrieve the Google, Facebook and LinkedIn application secrets configured on the site.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118424
+### CVE-2026-147577 — CRITICAL (CVSS: 9.8)
 
-### CVE-2026-118429 — HIGH (CVSS: 7.1)
+- Published: 2026-12-09T22:17:53.057
+- Description: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147577
 
-- Published: 2026-12-09T07:19:14.420
-- Description: The Duplicator  WordPress plugin before 5.1.1, duplicator-pro WordPress plugin before 5.1.1 does not honour the declared length of serialized strings when its installer repairs them during a migration, so a value a low-privileged user stores in a WordPress user-meta field is promoted to a live PHP object when an administrator migrates the site to a new URL, leading to PHP Object Injection and, through a bundled gadget class, remote code execution.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118429
+### CVE-2026-149018 — HIGH (CVSS: 8.1)
 
-### CVE-2026-118441 — HIGH (CVSS: 7.5)
+- Published: 2026-12-09T22:17:56.590
+- Description: In several places the driver writes values from the application or its users into SQL text or a connection string wrongly. Whoever supplies such a value can run SQL with the privileges of the application's database role, or change how the driver connects.
 
-- Published: 2026-12-09T07:19:14.570
-- Description: The W3 Total Cache WordPress plugin before 2.11.1 does not sanitize and escape some user-supplied input before reusing it in page output, which allows unauthenticated attackers to inject arbitrary web scripts that execute whenever a user, including a logged-in administrator, accesses an affected front-end page.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118441
+Connection string injection with Big5 locales (systems other than Windows). In the zh_TW and zh_HK locales, whose names do not name their encoding, whoever supplies a braced value in a connection string, such as a password, can add connection keywords. Those can send the login to another server or run SQL through ConnSettings. The fix for CVE-2026-136507 missed this case.
 
-### CVE-2026-118442 — HIGH (CVSS: 7.5)
+Connection keywords dropped after a NUL byte. When an application passes a NUL byte through inside a braced connection-string value, the driver drops every keyword after it, such as UID, Servername or SSLmode, without an error. An end user who supplies only the password can make the connection use a fallback account or connect without TLS. The fix for CVE-2026-136507 missed this case.
 
-- Published: 2026-12-09T07:19:14.713
-- Description: The W3 Total Cache WordPress plugin before 2.11.1 does not sanitize and escape some user-supplied input before reusing it in page output, which allows unauthenticated attackers to inject arbitrary web scripts that execute whenever a user, including a logged-in administrator, accesses an affected front-end page.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118442
+SQL injection after a change of client encoding. The driver escapes values by the client encoding the session had at connect time. After the application changes it, with SET client_encoding, RESET ALL or DISCARD ALL, on a server with standard_conforming_strings off, a bound value or a catalog function argument can run SQL. This affects sessions that change between GBK, BIG5, UHC or GB18030 and UTF8.
 
-### CVE-2026-118443 — LOW (CVSS: 3.7)
+SQL injection with the SHIFT_JIS_2004 client encoding. With client encoding SHIFT_JIS_2004 and a UTF8 database, the server converts one character of SHIFT_JIS_2004 into an ASCII backslash, which the driver did not escape. On a server with standard_conforming_strings off and backslash_quote on, a bound value or a catalog function argument that holds this character can run SQL. With the default backslash_quote, the server refuses such a value or stores different text.
 
-- Published: 2026-12-09T07:19:14.860
-- Description: The W3 Total Cache WordPress plugin before 2.11.1 does not prevent authenticated REST API responses from being stored in its cache and served to unauthenticated visitors, which allows unauthenticated attackers to obtain private information belonging to privileged users.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118443
+SQL injection in escape string constants. In an application that writes E'...' string constants with backslash escapes into its SQL text, user text inside such a constant can be rewritten by the driver and run as SQL. The fix for CVE-2026-136502 missed this case.
 
-### CVE-2026-118512 — HIGH (CVSS: 7.5)
+SQL injection through {fn convert()}. When a bound parameter is the first argument of an ODBC {fn convert(?, type)} escape, an end user who supplies only the bound value can run SQL. This affects statements whose parameters the driver writes into the SQL text: parameter arrays, UseDeclareFetch=1 or UseServerSidePrepare=0.
 
-- Published: 2026-12-09T07:19:15.000
-- Description: The Complianz GDPR/CCPA Cookie Consent Banner WordPress plugin before 7.5.8 does not escape the placeholder value it injects while rewriting embedded video players for its cookie blocker, and that rewrite can span unauthenticated comment content, so an unauthenticated attacker can post a comment that breaks out of an HTML attribute and runs arbitrary JavaScript in the browser of any logged-in user, including an administrator, who views the post after it has been approved.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118512
+SQL injection through SELECT @@IDENTITY. After an INSERT whose table name is written in some qualified forms, SELECT @@IDENTITY can pick up the column default of another table of the same name. Another role that can create a table on the search path can then make its own function run as the application's role. The fix for CVE-2026-136501 missed this case. Through the driver's cache of table information, SELECT @@IDENTITY can also run the column default of a table another user dropped, after the application creates one of the same name.
 
-### CVE-2026-118524 — HIGH (CVSS: 7.5)
+SQL injection through a discarded output parameter. When the driver writes parameter values into a procedure call itself and leaves out an output parameter, a -- comment that ends in a comma on the line before it lets the next bound value run as SQL. The driver does this with UseServerSidePrepare=0, or with a parameter array on a forward-only, read-only statement.
 
-- Published: 2026-12-09T07:19:15.150
-- Description: The Complianz GDPR/CCPA Cookie Consent Banner WordPress plugin before 7.5.8 does not escape a value it injects while rewriting embedded video players for its cookie blocker, which allows unauthenticated users to perform Stored Cross-Site Scripting attacks against users, including administrators, who view a post carrying a malicious approved comment.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118524
+Long function names in {fn ...} escapes. The driver cut a function name in an ODBC {fn ...} escape to 64 bytes. Another database user who can create functions in that schema can plant a function under the shortened name, and it runs with the application's privileges.
 
-### CVE-2026-118894 — MEDIUM (CVSS: 5.9)
+Long refcursor names. With FetchRefcursors=1 and UseDeclareFetch=1, a refcursor name of about 4 KB or more that a function returns changes the next query on the same statement handle, so a string parameter of that query can run as SQL.
 
-- Published: 2026-12-09T07:19:15.640
-- Description: Incorrect Authorization vulnerability in ash-project ash allows an actor to read related records that the read policies hide from them, via calculations marked authorize? true.
+This is fixed in psqlODBC 18.00.0009.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149018
 
-A calculation with authorize? true loads its relationships as the actor. When another load goes through the same embedded attribute, or through the same calculation of an embedded or :struct type, Ash.Actions.Read.Calculations (lib/ash/actions/read/calculations.ex) merges the two loads with Ash.Query.merge_query_load/3, which does not pass on that the relationships must be authorized. The relationship in the merged load is then read for the calculation with authorize?: false. For an embedded attribute, the calculation is computed from records the actor cannot read. In every case those records stay in the calculations map of the value they were loaded through. The other load can be a second such calculation or the caller's own load.
+### CVE-2026-149132 — CRITICAL (CVSS: 9.3)
 
-This issue affects ash: from 3.37.0 before 3.40.1.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118894
+- Published: 2026-12-09T22:17:56.793
+- Description: OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can submit a crafted versionCommand such as node\ -e\ require(...) to defeat the SAFE_VERSION_PROBE_ARG check and achieve remote command execution via execFileSync with shell:true on the server node.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149132
 
-### CVE-2026-119633 — HIGH (CVSS: 8.8)
+### CVE-2026-149133 — HIGH (CVSS: 7.5)
 
-- Published: 2026-12-09T07:19:16.420
-- Description: The BackWPup – WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 5.7.8 via the replaceValue function. This is due to insufficient serialized-string length repair in replaceValue() allowing a length desync when a crafted string boundary causes the regex capture to be truncated, skipping the length-fix branch while str_replace still grows the stored bytes. This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. Exploitation requires a Subscriber-level (or higher) attacker to first log in with a crafted User-Agent header to store attacker-controlled bytes in their own session_tokens usermeta, and subsequently requires an Administrator to perform a backup restore with the Migrate URL feature enabled.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-119633
+- Published: 2026-12-09T22:17:56.987
+- Description: A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149133
 
-### CVE-2026-121650 — MEDIUM (CVSS: 5.3)
+### CVE-2026-149134 — HIGH (CVSS: 7.5)
 
-- Published: 2026-12-09T07:19:20.290
-- Description: The Smart Coupons For WooCommerce Coupons WordPress plugin before 2.3.4 does not check that a giveaway coupon has been applied before adding its free product to the cart, which could allow unauthenticated visitors to obtain a store's giveaway products for free without meeting the coupon's conditions.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121650
+- Published: 2026-12-09T22:17:57.157
+- Description: A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.2, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.9, FortiManager 8.0.0 through 8.0.2, FortiManager 7.6.0 through 7.6.9, FortiManager Cloud 8.0.0 through 8.0.2, FortiManager Cloud 7.6.0 through 7.6.9 may allow  an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149134
 
-### CVE-2026-123120 — MEDIUM (CVSS: 5.3)
+### CVE-2026-149135 — HIGH (CVSS: 8.2)
 
-- Published: 2026-12-09T07:20:21.800
-- Description: The گیت‌لند | درگاه پرداخت هوشمند گیت‌لند WordPress plugin through 2.5.2 does not authenticate its payment return callbacks with a keyed cryptographic MAC, allowing unauthenticated attackers who have started and abandoned two orders of their own to forge a valid callback for any other customer's pending order and force it to fail, even if that customer then completes payment.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123120
+- Published: 2026-12-09T22:17:57.353
+- Description: A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.3, FortiAnalyzer Cloud 7.6.4 through 7.6.9, FortiAnalyzer Cloud 7.4.7 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.3, FortiManager 7.6.4 through 7.6.9, FortiManager 7.4.7 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.0 through 8.0.3, FortiManager Cloud 7.6.4 through 7.6.9, FortiManager Cloud 7.4.7 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149135
 
-### CVE-2026-123457 — HIGH (CVSS: 8.8)
+### CVE-2026-149136 — CRITICAL (CVSS: 9.1)
 
-- Published: 2026-12-09T07:20:21.957
-- Description: Fortra DCS for Windows opens Office attachments through COM automation when applying attachment password protection. The automation workflow does not explicitly disable Office macros before opening untrusted documents. A specially crafted macro-enabled Office attachment may execute active content during password-protection processing when Office security policy permits macro execution. Successful exploitation may result in code execution in the security context of the user performing the operation.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123457
+- Published: 2026-12-09T22:17:57.573
+- Description: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149136
 
-### CVE-2026-123459 — MEDIUM (CVSS: 6.5)
+### CVE-2026-149137 — CRITICAL (CVSS: 9.8)
 
-- Published: 2026-12-09T07:20:22.160
-- Description: DCS for Windows improperly processes external resource references while extracting metadata from certain Microsoft Word documents. A remote attacker can cause the application to initiate outbound HTTP or SMB requests during document processing, resulting in server-side request forgery (SSRF) and potential exposure of NTLM authentication material.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123459
+- Published: 2026-12-09T22:17:57.750
+- Description: An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149137
 
-### CVE-2026-124275 — HIGH (CVSS: 8.0)
+### CVE-2026-149138 — CRITICAL (CVSS: 9.1)
 
-- Published: 2026-12-09T07:20:22.740
-- Description: A security issue was discovered in Kubernetes where an authenticated user who can create or update a CustomResourceDefinition, and read its custom resources, may be able to execute arbitrary code as the kube-apiserver process. The vulnerable code path is reached only through a CustomResourceDefinition whose additionalPrinterColumns[].jsonPath uses the JSONPath range keyword, where concurrent Table-format reads of its custom resources cause a data race in the k8s.io/client-go JSONPath evaluator. Exploitation to code execution depends on the exact kube-apiserver binary and CPU architecture; the same issue may also crash kube-apiserver, causing a denial of service, on any build. Other components that use k8s.io/client-go/util/jsonpath and share a parsed JSONPath across goroutines may also be affected. This issue affects kube-apiserver versions 1.37.0 through 1.37.3, 1.36.0 through 1.36.7, and 1.35.11 and earlier, back to 1.11, and k8s.io/client-go versions 0.37.0 through 0.37.3, 0.36.0 through 0.36.7, and 0.35.11 and earlier.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124275
+- Published: 2026-12-09T22:17:57.980
+- Description: A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-149138
 
-### CVE-2026-124658 — MEDIUM (CVSS: 5.3)
+### CVE-2026-1006 — MEDIUM (CVSS: 6.5)
 
-- Published: 2026-12-09T07:20:23.060
-- Description: The Greenpay Payment Gateway WordPress plugin before 4.0.10 does not verify the authenticity of an incoming webhook notification before acting on it, allowing unauthenticated attackers to delete any customer's saved payment method.
-- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124658
+- Published: 2026-12-09T22:17:58.143
+- Description: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 12.8 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to cause a denial of service through excessive resource consumption when rendering snippets due to missing resource limits.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-1006
+
+### CVE-2026-95854 — MEDIUM (CVSS: 4.4)
+
+- Published: 2026-12-09T22:17:59.817
+- Description: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.18.0, the run_pipeline, rerun_workflow, and run_rollback_pipeline tools omit the destructiveHint annotation, so MCP hosts that rely on tool annotations may invoke pipeline reruns or rollbacks without destructive-action confirmation or elevated-risk handling. This issue is fixed in version 0.18.0.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95854
+
+### CVE-2026-95855 — CRITICAL (CVSS: 9.0)
+
+- Published: 2026-12-09T22:18:00.020
+- Description: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95855
+
+### CVE-2026-95856 — CRITICAL (CVSS: 9.5)
+
+- Published: 2026-12-09T22:18:00.140
+- Description: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In documented shared-token remote deployments, affected versions require no authentication when REQUIRE_REQUEST_TOKEN is unset, so an unauthenticated network caller can inject commands that execute in the CircleCI job under CIRCLE_TOKEN and can access context or environment secrets; authenticated callers can reach the same sink through other transports. This issue is fixed in version 0.16.1.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95856
+
+### CVE-2026-0332 — MEDIUM (CVSS: 5.2)
+
+- Published: 2026-12-09T23:17:04.797
+- Description: When configured using SAML, a session fixation vulnerability in Idira PAM Self-Hosted Password Vault Web Access (PVWA) enables an unauthenticated attacker to impersonate a legitimate authorized user and perform actions as that user. This requires the legitimate user to first click on a malicious link provided by the attacker.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-0332
+
+### CVE-2026-0333 — MEDIUM (CVSS: 5.2)
+
+- Published: 2026-12-09T23:17:05.017
+- Description: An integrity check bypass vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider installer on Windows may enable an attacker with a man-in-the-middle (MitM) position during installation to execute arbitrary code with elevated privileges.
+- Source: https://nvd.nist.gov/vuln/detail/CVE-2026-0333
